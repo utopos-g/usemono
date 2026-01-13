@@ -1,0 +1,101 @@
+.title-root {
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 10px;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+
+
+    .title {
+        font-size: 3.8rem;
+        font-family: var(--english-title-font);
+        font-weight: bold;
+
+    }
+
+    .sub-title {
+        font-size: 1rem;
+        font-family: var(--english-font);
+    }
+    .describe{
+        color: var(--secondary-text-color);
+        margin-top: 80px;
+        font-size: 0.6rem;
+    }
+    .describe .big{
+        font-size: 1.0rem;
+
+    }
+}
+h1{
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+.root{
+    padding: 0 10px;
+    text-align: center;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+.root span{
+
+}
+.cell {
+
+    display: flex;
+    gap: 5px;
+    padding: 10px;
+
+    img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .data {
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        padding: 10px;
+
+        .title {
+            font-size: 1.2rem;
+            /*font-family: var(--english-font);*/
+            font-weight: bold;
+        }
+
+        .sub-title {
+            color: var(--secondary-text-color);
+            font-family: var(--english-font);
+            font-size: 0.7em;
+        }
+
+        .content {}
+    }
+}
+
+.sign-up-root{
+    padding: 50px 0;
+    text-align: center;
+}
+/**/
+html, body {
+    height: 100%;
+}
+
+
+/**/
+@media screen and (max-width: 600px) {
+
+    .battle-cell {
+        .main {
+            font-size: 0.5rem;
+
+            .strong {
+                font-size: 0.8rem;
+            }
+        }
+    }
+}
