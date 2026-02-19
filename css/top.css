@@ -7,7 +7,9 @@
     padding: 120px 10px;
     word-break: keep-all;
     overflow-wrap: break-word;
-
+    filter:
+            drop-shadow(0px 0px 1px var(--primary-bg-color))
+            drop-shadow(0px 0px 3px var(--secondary-bg-color));
 
     .title {
         font-size: 3.8rem;

@@ -8,7 +8,7 @@
     padding: 12px 24px;
     background-image: linear-gradient(var(--primary-bg-color) 50%, #00000000);
     border-bottom: 0 solid var(--public-accent-color);
-    font-family: var(--english-font), sans-serif;
+    font-family: var(--english-title-font), sans-serif;
     font-size: 1.2rem;
     color: var(--secondary-text-color);
 

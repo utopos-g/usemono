@@ -30,10 +30,6 @@ require __DIR__ . "/app/flash.php";
 $router = new AltoRouter();
 $router->setBasePath(BASE_URL);
 
-// 独自トークン
-$router->addMatchTypes([
-    'c' => '(?:\d{2})+'   // composite code
-]);
 /**
  * ログインしているならexit
  * @return void
@@ -79,9 +75,11 @@ $router->map('GET', '/', function () {
 //
 
 
-
-$router->map('GET', '/view/[a:uuid]', function ($uuid) {
-    render('view', ['title' => '','uuid'=>$uuid]);
+$router->map('GET', '/character', function () {
+    render('character', ['title' => '']);
+});
+$router->map('GET', '/character/[a:uuid]', function ($uuid) {
+    render('character', ['title' => '','uuid'=>$uuid]);
 });
 
 

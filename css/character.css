@@ -1,0 +1,137 @@
+
+.root
+{
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    grid-template-rows: auto auto auto;
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+}
+.title { grid-area: 1 / 1 / 2 / 3; }
+.portrait { grid-area: 2 / 1 / 3 / 2; }
+.detail { grid-area: 2 / 2 / 3 / 3; }
+
+
+/*
+タイトル
+*/
+.title
+{
+
+    .no
+    {
+        font-family: var(--english-font);
+        font-size: 1.0rem;
+    }
+    .name
+    {
+        font-size: 1.2rem;
+    }
+}
+
+/*
+ポートレート
+ */
+.portrait
+{
+
+    position: relative;
+    width: 300px;
+    aspect-ratio: 3/4;
+}
+
+.portrait .layer
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.text
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.no
+{
+    margin-top: 20px;
+    margin-left: 30px;
+    font-family: var(--english-font);
+    font-size: 1.0rem;
+    filter:
+            drop-shadow(0px 0px 1px var(--primary-bg-color))
+            drop-shadow(0px 0px 3px var(--secondary-bg-color));
+}
+.name
+{
+    margin-bottom: 30px;
+    margin-right: 16px;
+    font-size: 1.5rem;
+    letter-spacing: -0.1em;
+    font-family: var(--impact-font);
+    text-align: end;
+    filter:
+            drop-shadow(0px 0px 1px var(--primary-bg-color))
+            drop-shadow(0px 0px 3px var(--secondary-bg-color));
+}
+
+.mask-under{
+    mask-image: url("./../resources/frame_mask1.png");
+    mask-size: contain;
+}
+.mask-under img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    margin: auto auto;
+    filter:
+            drop-shadow(-1px -1px 0px var(--primary-bg-color))
+            drop-shadow(1px 1px 0px var(--primary-bg-color))
+            drop-shadow(5px 5px 8px var(--secondary-bg-color));
+}
+.mask-over{
+    mask-image: url("./../resources/frame_mask2.png");
+    mask-size: contain;
+}
+.frame
+{
+    --frame-size: 100px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("./../resources/frame.png");
+    background-size: contain;
+}
+
+/*
+説明
+ */
+.detail
+{
+    padding: 20px;
+    font-family: var(--impact-font), var(--font);
+    .selif
+    {
+        font-family: var(--impact-font), var(--font);
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .title { grid-area: 1 / 1 / 2 / 3; }
+    .portrait { grid-area: 2 / 1 / 3 / 3; }
+    .detail { grid-area: 3 / 1 / 4 / 3; }
+
+    .portrait
+    {
+        width: 100%;
+        max-width: 300px;
+    }
+}

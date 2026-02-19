@@ -19,7 +19,7 @@ if (isset($user)) {
 
 <header class="site-header">
     <div class="header-left">
-        <a class="link" href="<?= basePath('/') ?>"><b>LAYER DOCK</b></a>
+        <a class="link" href="<?= basePath('/') ?>"><b>ウセモノサガシ</b></a>
     </div>
 
     <button class="nav-toggle" aria-expanded="false" aria-controls="header-menu" aria-label="メニューを開閉">
